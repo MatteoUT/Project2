@@ -28,3 +28,4 @@
 // Fri, Oct 17, 2025  3:20:52 PM - Patch insecure direct object reference
 // Fri, Oct 17, 2025  3:20:54 PM - Correct error in build script
 // Fri, Oct 17, 2025  3:20:54 PM - Patch insecure direct object reference
+// Fri, Oct 17, 2025  3:20:55 PM - Fix broken websocket reconnection logic
