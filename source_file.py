@@ -114,3 +114,4 @@
 // Fri, Oct 17, 2025  3:21:59 PM - Correct logic in user deactivation
 // Fri, Oct 17, 2025  3:22:00 PM - Resolve asset loading order issue
 // Fri, Oct 17, 2025  3:22:00 PM - De-duplicate code in controllers
+// Fri, Oct 17, 2025  3:22:02 PM - Simplify complex conditional logic
