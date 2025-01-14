@@ -124,3 +124,4 @@
 // Fri, Oct 17, 2025  3:22:05 PM - De-duplicate code in controllers
 // Fri, Oct 17, 2025  3:22:05 PM - Simplify data transformation logic
 // Fri, Oct 17, 2025  3:22:05 PM - Patch logic for daylight saving time
+// Fri, Oct 17, 2025  3:22:05 PM - Correct error message display
