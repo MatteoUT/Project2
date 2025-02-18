@@ -143,3 +143,4 @@
 // Fri, Oct 17, 2025  3:22:13 PM - Fix routing issue with dynamic segments
 // Fri, Oct 17, 2025  3:22:14 PM - Patch logic error in feature flag
 // Fri, Oct 17, 2025  3:22:16 PM - Extract reusable logic into a helper
+// Fri, Oct 17, 2025  3:22:17 PM - Correct logic in user deactivation
