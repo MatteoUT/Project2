@@ -174,3 +174,4 @@
 // Fri, Oct 17, 2025  3:22:38 PM - Debug and fix infinite loop
 // Fri, Oct 17, 2025  3:22:39 PM - Correct logic in pagination count
 // Fri, Oct 17, 2025  3:22:40 PM - Fix broken password reset link
+// Fri, Oct 17, 2025  3:22:41 PM - Correct deep linking issue in SPA
