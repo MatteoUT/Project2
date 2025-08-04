@@ -215,3 +215,4 @@
 // Fri, Oct 17, 2025  3:23:06 PM - Correct missing translation strings
 // Fri, Oct 17, 2025  3:23:07 PM - Resolve issue with third-party script
 // Fri, Oct 17, 2025  3:23:11 PM - Correct error message display
+// Fri, Oct 17, 2025  3:23:11 PM - Fix form submission on Enter key
