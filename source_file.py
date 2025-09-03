@@ -240,3 +240,4 @@
 // Fri, Oct 17, 2025  3:23:25 PM - Correct redirect loop after login
 // Fri, Oct 17, 2025  3:23:26 PM - Rename variables for better clarity
 // Fri, Oct 17, 2025  3:23:26 PM - Fix broken password reset link
+// Fri, Oct 17, 2025  3:23:26 PM - Patch server crash on malformed request
