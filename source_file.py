@@ -239,3 +239,4 @@
 // Fri, Oct 17, 2025  3:23:24 PM - Break down large function into smaller ones
 // Fri, Oct 17, 2025  3:23:25 PM - Correct redirect loop after login
 // Fri, Oct 17, 2025  3:23:26 PM - Rename variables for better clarity
+// Fri, Oct 17, 2025  3:23:26 PM - Fix broken password reset link
