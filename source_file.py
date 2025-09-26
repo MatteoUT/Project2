@@ -247,3 +247,4 @@
 // Fri, Oct 17, 2025  3:23:30 PM - Resolve problem with service worker cache
 // Fri, Oct 17, 2025  3:23:30 PM - Resolve missing key in list rendering
 // Fri, Oct 17, 2025  3:23:30 PM - Patch SSR hydration mismatch
+// Fri, Oct 17, 2025  3:23:32 PM - Fix broken sorting on data table
